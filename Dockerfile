@@ -4,7 +4,7 @@
 # - seeds /freqtrade/user_data on first boot (strategies skeleton + default config)
 # - enables the REST API + bundled FreqUI on 0.0.0.0:8080
 # - runs as root so the Railway-managed volume (root-owned) is writable
-FROM freqtradeorg/freqtrade:2026.9
+FROM freqtradeorg/freqtrade:2026.11@sha256:a12ed0f7fa242f963a55bd3e55bc261f225f9cad9ee6164965ab8d45e3060837
 
 USER root
 
